@@ -1,0 +1,6 @@
+requests
+PyYAML
+colorama
+pystyle
+psutil
+fade

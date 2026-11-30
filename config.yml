@@ -1,0 +1,21 @@
+settings:
+  # Number of account threads to run concurrently
+  max_threads: 5
+
+  # Set to true to run without proxies
+  proxyless: false
+
+  # How many codes to try per office token session before re-logging in
+  codes_per_session: 10
+
+  # Max retries for failed requests
+  max_retries: 3
+
+  # Delay between retries (seconds)
+  retry_delay: 2
+
+# Proxy list (only used if proxyless: false)
+# Format: user:pass@ip:port OR ip:port:user:pass
+proxies:
+  # - "user:pass@ip:port"
+  # - "user2:pass2@ip2:port2"
