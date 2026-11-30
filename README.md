@@ -79,7 +79,7 @@ email@example.com:password
 Lines beginning with `#` are ignored.
 
 > [!WARNING]
-> Keep this file private. Never commit account credentials or other secrets to source control.
+> Keep this file private. Never commit account credentials or other secrets to source control. (Thanks claude claude for telling me that)
 
 ### Codes
 
